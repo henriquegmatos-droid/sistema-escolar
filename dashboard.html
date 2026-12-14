@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - Sistema Acadêmico</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <h1>SysDev</h1>
+        </div>
+        <nav class="menu">
+            <li><a href="dashboard.html" class="ativo">Início</a></li>
+            <li><a href="cadastro.html">cadastrar Aluno</a></li>
+            <li><a href="listagem.html">Listar Alunos</a></li>
+            <li><a href="sobre.html">Sobre o Sistema</a></li>
+        </nav>
+        <button id="btnSair" class="btn-sair">Sair</button>
+    </aside>
+
+    <main class="conteudo">
+        <header>
+        <h2>Painel Principal</h2>
+        <span id="boasVindas">Olá, Usuário</span>
+    </header>
+    <section class="cards">
+        <div class="card">
+            <h3>Alunos Cadastrados</h3>
+            <p id="totalAlunos">0</p>
+        </div>
+        <div class="card">
+            <h3>Status do servidor</h3>
+            <p class="status-ok">Online (LocalStorage)</p>
+        </div>
+    </section>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
